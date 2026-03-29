@@ -1,4 +1,4 @@
-![user flow](https://github.com/user-attachments/assets/feaa949c-45ef-4eec-9222-2076efc82965)
+![user flow](https://github.com/user-attachments/assets/1e02d294-3f45-486f-97bd-dcf98e41ed2f)
 ![host](https://github.com/user-attachments/assets/123c4649-1f3c-441c-a62f-b103ba58df85)
 ![join](https://github.com/user-attachments/assets/f3d2a2bb-bd1f-45eb-b50f-3481953c5d2e)
 ![game flow](https://github.com/user-attachments/assets/ee8f2184-43fe-4cc7-97f7-4a768eeab344)

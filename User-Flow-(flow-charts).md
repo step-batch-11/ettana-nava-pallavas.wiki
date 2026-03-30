@@ -4,7 +4,7 @@
 ![game flow](https://github.com/user-attachments/assets/1674ae80-a2c8-4b5f-bfba-ec6b916ae7f7)
 ![initial setup](https://github.com/user-attachments/assets/a4502166-f186-4d5e-bde7-4e7b4086f007)
 ![initial pin placing](https://github.com/user-attachments/assets/c81db876-d2e9-4f57-917e-b1c25bb4fcad)
-![player's turn](https://github.com/user-attachments/assets/dc145dd0-a967-4e9d-8c03-ddc00eabbc74)
+![player turn](https://github.com/user-attachments/assets/25b98ec2-ed53-40fc-8003-6748249bdef8)
 ![exchange card](https://github.com/user-attachments/assets/3c0ff2b3-157d-42eb-a980-3ff3ec903145)
 ![move and swap](https://github.com/user-attachments/assets/c4ee3680-47a8-493c-9b84-77d03c646249)
 ![paid swap](https://github.com/user-attachments/assets/e09767e4-a422-44d9-a02d-edcf1c865739)
